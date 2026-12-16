@@ -48,7 +48,7 @@ Animated GIFs can remain animated in GitHub's Markdown view. PDF export generall
 - Keep existing Microsoft Learn image URLs in chapter Markdown unless a specific asset has been cleared for local redistribution and a deliberate change is approved.
 - Do not crop, annotate, or otherwise alter Microsoft product screenshots. Microsoft's published screenshot guidance permits use in documentation and tutorial books subject to its stated restrictions; check the current guidance before publication.
 - Exclude screenshots containing identifiable individuals, third-party content, beta-only screens, boot-up/opening/splash screens, or other restricted material.
-- Retain source and attribution information for every non-original asset. Do not imply Microsoft sponsorship or endorsement.
+- Retain source and attribution information for every non-original asset. Where relying on Microsoft's published permission guidelines, include the required statement: `Used with permission from Microsoft.` Do not imply Microsoft sponsorship or endorsement.
 
 ## Source register
 
